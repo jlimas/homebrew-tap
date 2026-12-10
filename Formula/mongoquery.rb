@@ -1,28 +1,28 @@
 class Mongoquery < Formula
   desc "Read-only MongoDB query CLI"
   homepage "https://github.com/jlimas/mongoquery"
-  version "2026.11.17.1"
+  version "2026.12.10.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/jlimas/mongoquery/releases/download/v2026.11.17.1/mongoquery_darwin_arm64.tar.gz"
-      sha256 "a99cb92663032ce723e8d777051cdf0340f9ad2a065650eda30cf838b1ac8d3a"
+      url "https://github.com/jlimas/mongoquery/releases/download/v2026.12.10.1/mongoquery_darwin_arm64.tar.gz"
+      sha256 "ac9df544b70e30770510583abce6dd7843768a5131e745c66a029e354cd3f4dc"
     end
     on_intel do
-      url "https://github.com/jlimas/mongoquery/releases/download/v2026.11.17.1/mongoquery_darwin_amd64.tar.gz"
-      sha256 "17fd009482c6ce891282e531361ba1a0cdb2fe4895f6c11e42b737ef8a2e2a06"
+      url "https://github.com/jlimas/mongoquery/releases/download/v2026.12.10.1/mongoquery_darwin_amd64.tar.gz"
+      sha256 "3ff96bf1a9855b64e3927aad1b349d34c90c71da41263c7bcaff392db4144e52"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jlimas/mongoquery/releases/download/v2026.11.17.1/mongoquery_linux_arm64.tar.gz"
-      sha256 "5718a242d85e8cf8c521d7772508265a59bce55920873f318015957071b23b51"
+      url "https://github.com/jlimas/mongoquery/releases/download/v2026.12.10.1/mongoquery_linux_arm64.tar.gz"
+      sha256 "f8a1e67ae8e7edd5024ed072dfd253ae67420cbcd6b909c757a0427401b9bfdd"
     end
     on_intel do
-      url "https://github.com/jlimas/mongoquery/releases/download/v2026.11.17.1/mongoquery_linux_amd64.tar.gz"
-      sha256 "698ebe3261fe1760abea148f5fefd020717ff8078a6fd2199afd400717ef6a85"
+      url "https://github.com/jlimas/mongoquery/releases/download/v2026.12.10.1/mongoquery_linux_amd64.tar.gz"
+      sha256 "3d892ec0d648fe3d43a920c0d3e6cbe881aedb625a8cb78b9a75de3b41abffc2"
     end
   end
 
